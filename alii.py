@@ -1,5 +1,1 @@
-a = 2
-b = 5
-c = 7
-
-print( a, b, c)
+print(2 + 5)
